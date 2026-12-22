@@ -10,7 +10,6 @@
 
 ### 🚀 About Me
 
-🔭 &nbsp;I'm currently working on **Shadow Game**  
 🌱 &nbsp;I'm currently learning **ML | LLM**
 
 ### 🛠️ Tech Stack
@@ -34,9 +33,17 @@
 </p>
 
 <p align="left">
+  <strong>AI &amp; LLM</strong><br/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/LM%20Studio-000000?style=for-the-badge&logo=lmstudio&logoColor=white" alt="LM Studio" />
+  <img src="https://img.shields.io/badge/Lovable-FF6D1B?style=for-the-badge" alt="Lovable" />
+</p>
+
+<p align="left">
   <strong>Tools &amp; Platforms</strong><br/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=webstorm&logoColor=white" alt="WebStorm" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
 
